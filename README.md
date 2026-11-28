@@ -149,3 +149,9 @@ Edit `src/utils/config.py` or set these in your `.env`:
 ## ⚠️ Disclaimer
 
 This tool is for informational and educational purposes only. It does not constitute legal advice.
+
+## Screenshot
+
+The Gradio app running (Upload & Process tab). Answering questions and summarizing require an `OPENAI_API_KEY`; without one the app still launches and reports that a document must be processed first. (Emoji icons show as boxes in this headless capture - a font artifact of the capture environment, not the app.)
+
+![The Gradio UI, Upload and Process tab](docs/screenshots/gradio-upload-tab.png)
